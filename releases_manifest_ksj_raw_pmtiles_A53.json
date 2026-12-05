@@ -1,0 +1,167 @@
+{
+  "updatedAt": "2026-12-05T05:02:00.485+09:00",
+  "assets": [
+    {
+      "releaseRepo": "ksj_raw_pmtiles_A53",
+      "fileName": "A53_23_010.pmtiles",
+      "outputPath": "E:\\MyWorkspaces\\pnpmManagedWS\\TopoProject\\Workspace\\publicRepos\\JapanHazardMap\\ksj_raw_pmtiles_A53\\A53_23_010.pmtiles",
+      "bytes": 9505632,
+      "sizeGiB": 0.009,
+      "overSizeLimit": false,
+      "sourceCount": 97
+    },
+    {
+      "releaseRepo": "ksj_raw_pmtiles_A53",
+      "fileName": "A53_23_030.pmtiles",
+      "outputPath": "E:\\MyWorkspaces\\pnpmManagedWS\\TopoProject\\Workspace\\publicRepos\\JapanHazardMap\\ksj_raw_pmtiles_A53\\A53_23_030.pmtiles",
+      "bytes": 21933344,
+      "sizeGiB": 0.02,
+      "overSizeLimit": false,
+      "sourceCount": 131
+    },
+    {
+      "releaseRepo": "ksj_raw_pmtiles_A53",
+      "fileName": "A53_23_050.pmtiles",
+      "outputPath": "E:\\MyWorkspaces\\pnpmManagedWS\\TopoProject\\Workspace\\publicRepos\\JapanHazardMap\\ksj_raw_pmtiles_A53\\A53_23_050.pmtiles",
+      "bytes": 68676186,
+      "sizeGiB": 0.064,
+      "overSizeLimit": false,
+      "sourceCount": 189
+    },
+    {
+      "releaseRepo": "ksj_raw_pmtiles_A53",
+      "fileName": "A53_23_100.pmtiles",
+      "outputPath": "E:\\MyWorkspaces\\pnpmManagedWS\\TopoProject\\Workspace\\publicRepos\\JapanHazardMap\\ksj_raw_pmtiles_A53\\A53_23_100.pmtiles",
+      "bytes": 101862797,
+      "sizeGiB": 0.095,
+      "overSizeLimit": false,
+      "sourceCount": 204
+    },
+    {
+      "releaseRepo": "ksj_raw_pmtiles_A53",
+      "fileName": "A53_23_150.pmtiles",
+      "outputPath": "E:\\MyWorkspaces\\pnpmManagedWS\\TopoProject\\Workspace\\publicRepos\\JapanHazardMap\\ksj_raw_pmtiles_A53\\A53_23_150.pmtiles",
+      "bytes": 59107319,
+      "sizeGiB": 0.055,
+      "overSizeLimit": false,
+      "sourceCount": 103
+    },
+    {
+      "releaseRepo": "ksj_raw_pmtiles_A53",
+      "fileName": "A53_25_030.pmtiles",
+      "outputPath": "E:\\MyWorkspaces\\pnpmManagedWS\\TopoProject\\Workspace\\publicRepos\\JapanHazardMap\\ksj_raw_pmtiles_A53\\A53_25_030.pmtiles",
+      "bytes": 21319496,
+      "sizeGiB": 0.02,
+      "overSizeLimit": false,
+      "sourceCount": 140
+    },
+    {
+      "releaseRepo": "ksj_raw_pmtiles_A53",
+      "fileName": "A53_24_010.pmtiles",
+      "outputPath": "E:\\MyWorkspaces\\pnpmManagedWS\\TopoProject\\Workspace\\publicRepos\\JapanHazardMap\\ksj_raw_pmtiles_A53\\A53_24_010.pmtiles",
+      "bytes": 12336670,
+      "sizeGiB": 0.011,
+      "overSizeLimit": false,
+      "sourceCount": 118
+    },
+    {
+      "releaseRepo": "ksj_raw_pmtiles_A53",
+      "fileName": "A53_24_030.pmtiles",
+      "outputPath": "E:\\MyWorkspaces\\pnpmManagedWS\\TopoProject\\Workspace\\publicRepos\\JapanHazardMap\\ksj_raw_pmtiles_A53\\A53_24_030.pmtiles",
+      "bytes": 23778572,
+      "sizeGiB": 0.022,
+      "overSizeLimit": false,
+      "sourceCount": 159
+    },
+    {
+      "releaseRepo": "ksj_raw_pmtiles_A53",
+      "fileName": "A53_24_050.pmtiles",
+      "outputPath": "E:\\MyWorkspaces\\pnpmManagedWS\\TopoProject\\Workspace\\publicRepos\\JapanHazardMap\\ksj_raw_pmtiles_A53\\A53_24_050.pmtiles",
+      "bytes": 43812142,
+      "sizeGiB": 0.041,
+      "overSizeLimit": false,
+      "sourceCount": 189
+    },
+    {
+      "releaseRepo": "ksj_raw_pmtiles_A53",
+      "fileName": "A53_24_100.pmtiles",
+      "outputPath": "E:\\MyWorkspaces\\pnpmManagedWS\\TopoProject\\Workspace\\publicRepos\\JapanHazardMap\\ksj_raw_pmtiles_A53\\A53_24_100.pmtiles",
+      "bytes": 70393406,
+      "sizeGiB": 0.066,
+      "overSizeLimit": false,
+      "sourceCount": 230
+    },
+    {
+      "releaseRepo": "ksj_raw_pmtiles_A53",
+      "fileName": "A53_25_100.pmtiles",
+      "outputPath": "E:\\MyWorkspaces\\pnpmManagedWS\\TopoProject\\Workspace\\publicRepos\\JapanHazardMap\\ksj_raw_pmtiles_A53\\A53_25_100.pmtiles",
+      "bytes": 37138286,
+      "sizeGiB": 0.035,
+      "overSizeLimit": false,
+      "sourceCount": 160
+    },
+    {
+      "releaseRepo": "ksj_raw_pmtiles_A53",
+      "fileName": "A53_25_150.pmtiles",
+      "outputPath": "E:\\MyWorkspaces\\pnpmManagedWS\\TopoProject\\Workspace\\publicRepos\\JapanHazardMap\\ksj_raw_pmtiles_A53\\A53_25_150.pmtiles",
+      "bytes": 9631520,
+      "sizeGiB": 0.009,
+      "overSizeLimit": false,
+      "sourceCount": 44
+    },
+    {
+      "releaseRepo": "ksj_raw_pmtiles_A53",
+      "fileName": "A53_25_010.pmtiles",
+      "outputPath": "E:\\MyWorkspaces\\pnpmManagedWS\\TopoProject\\Workspace\\publicRepos\\JapanHazardMap\\ksj_raw_pmtiles_A53\\A53_25_010.pmtiles",
+      "bytes": 6703846,
+      "sizeGiB": 0.006,
+      "overSizeLimit": false,
+      "sourceCount": 77
+    },
+    {
+      "releaseRepo": "ksj_raw_pmtiles_A53",
+      "fileName": "A53_25_050.pmtiles",
+      "outputPath": "E:\\MyWorkspaces\\pnpmManagedWS\\TopoProject\\Workspace\\publicRepos\\JapanHazardMap\\ksj_raw_pmtiles_A53\\A53_25_050.pmtiles",
+      "bytes": 21141797,
+      "sizeGiB": 0.02,
+      "overSizeLimit": false,
+      "sourceCount": 134
+    },
+    {
+      "releaseRepo": "ksj_raw_pmtiles_A53",
+      "fileName": "A53_24_150.pmtiles",
+      "outputPath": "E:\\MyWorkspaces\\pnpmManagedWS\\TopoProject\\Workspace\\publicRepos\\JapanHazardMap\\ksj_raw_pmtiles_A53\\A53_24_150.pmtiles",
+      "bytes": 44775089,
+      "sizeGiB": 0.042,
+      "overSizeLimit": false,
+      "sourceCount": 102
+    },
+    {
+      "releaseRepo": "ksj_raw_pmtiles_A53",
+      "fileName": "A53_25_200.pmtiles",
+      "outputPath": "E:\\MyWorkspaces\\pnpmManagedWS\\TopoProject\\Workspace\\publicRepos\\JapanHazardMap\\ksj_raw_pmtiles_A53\\A53_25_200.pmtiles",
+      "bytes": 2529052,
+      "sizeGiB": 0.002,
+      "overSizeLimit": false,
+      "sourceCount": 22
+    },
+    {
+      "releaseRepo": "ksj_raw_pmtiles_A53",
+      "fileName": "A53_24_200.pmtiles",
+      "outputPath": "E:\\MyWorkspaces\\pnpmManagedWS\\TopoProject\\Workspace\\publicRepos\\JapanHazardMap\\ksj_raw_pmtiles_A53\\A53_24_200.pmtiles",
+      "bytes": 7716329,
+      "sizeGiB": 0.007,
+      "overSizeLimit": false,
+      "sourceCount": 46
+    },
+    {
+      "releaseRepo": "ksj_raw_pmtiles_A53",
+      "fileName": "A53_23_200.pmtiles",
+      "outputPath": "E:\\MyWorkspaces\\pnpmManagedWS\\TopoProject\\Workspace\\publicRepos\\JapanHazardMap\\ksj_raw_pmtiles_A53\\A53_23_200.pmtiles",
+      "bytes": 1198209,
+      "sizeGiB": 0.001,
+      "overSizeLimit": false,
+      "sourceCount": 5
+    }
+  ]
+}
